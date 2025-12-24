@@ -1,0 +1,17 @@
+---@class PNPlayer
+---@field source number
+---@field license string
+---@field name string
+---@field char PNCharacter|nil
+---@field Functions table
+
+---@class PNCharacter
+---@field id number
+---@field slot number
+---@field firstname string
+---@field lastname string
+---@field dob string|nil
+---@field gender string|nil
+---@field phone string|nil
+---@field metadata table
+---@field position table|nil
